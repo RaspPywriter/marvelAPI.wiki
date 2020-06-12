@@ -11,7 +11,8 @@ So to access the description of the hero, which is what I want to return to the 
 var description = results[0].description;
 console.log(results[0].description);
 
-
 Accessing JSON objects
 
+The onreadystatechange property specifies a function to be executed every time the status of the XMLHttpRequest object changes:
+Http.onreadystatechange = (e) => {
 [[Troubleshooting]]
