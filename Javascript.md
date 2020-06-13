@@ -15,6 +15,9 @@ Accessing JSON objects
 
 XMLHttpRequest (XHR) objects are used to interact with servers. You can retrieve data from a URL without having to do a full page refresh. This enables a Web page to update just part of a page without disrupting what the user is doing.
 
+XMLHttpRequest()
+The constructor initializes an XMLHttpRequest. It must be called before any other method calls.
+
 The onreadystatechange property specifies a function to be executed every time the status of the XMLHttpRequest object changes:
 Http.onreadystatechange = (e) => {
 
