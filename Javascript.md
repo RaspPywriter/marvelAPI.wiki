@@ -13,6 +13,10 @@ console.log(results[0].description);
 
 Accessing JSON objects
 
+XMLHttpRequest (XHR) objects are used to interact with servers. You can retrieve data from a URL without having to do a full page refresh. This enables a Web page to update just part of a page without disrupting what the user is doing.
+
 The onreadystatechange property specifies a function to be executed every time the status of the XMLHttpRequest object changes:
 Http.onreadystatechange = (e) => {
+
+
 [[Troubleshooting]]
